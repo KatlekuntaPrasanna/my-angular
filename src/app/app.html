@@ -1,0 +1,37 @@
+<div class="login-container">
+
+    <h2 *ngIf="isLoginMode">Login</h2>
+    <h2 *ngIf="!isLoginMode">Register</h2>
+
+    <label>Username</label>
+    <input type="text" [(ngModel)]="username" />
+
+    <label>Password</label>
+    <input type="password" [(ngModel)]="password" />
+
+    <!-- Register Only -->
+    <div *ngIf="!isLoginMode">
+        <label>Confirm Password</label>
+        <input type="password" [(ngModel)]="confirmPassword" />
+    </div>
+
+    <!-- Captcha only for login -->
+    <div *ngIf="isLoginMode" class="captcha-section">
+        <div class="captcha-text">{{ captchaText }}</div>
+        <button type="button" (click)="generateCaptcha()">↻</button>
+
+        <label>Enter Captcha</label>
+        <input type="text" [(ngModel)]="userCaptchaInput" />
+    </div>
+
+    <button class="login-btn" *ngIf="isLoginMode" (click)="login()">Login</button>
+    <button class="login-btn" *ngIf="!isLoginMode" (click)="register()">Register</button>
+
+    <p class="error" *ngIf="errorMessage">{{errorMessage}}</p>
+    <p class="success" *ngIf="successMessage">{{successMessage}}</p>
+
+    <p class="switch-link" (click)="switchMode()">
+        {{ isLoginMode ? 'New user? Register here' : 'Already registered? Login here' }}
+    </p>
+
+</div>

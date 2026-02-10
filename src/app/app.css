@@ -1,0 +1,76 @@
+.login-container {
+    width: 320px;
+    margin: 60px auto;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-family: Arial, sans-serif;
+}
+
+input {
+    padding: 8px;
+    font-size: 14px;
+}
+
+.captcha-box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.login-btn {
+    padding: 10px;
+    background-color: #1976d2;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.login-btn:hover {
+    background-color: #0d5bb5;
+}
+
+.error {
+    color: red;
+}
+
+.success {
+    color: green;
+}
+
+.captcha-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.captcha-text {
+    font-weight: bold;
+    font-size: 20px;
+    letter-spacing: 3px;
+    background: #f2f2f2;
+    padding: 6px 10px;
+    border-radius: 4px;
+    user-select: none;
+}
+
+.switch-link {
+    margin-top: 10px;
+    color: #1976d2;
+    cursor: pointer;
+    text-align: center;
+}
+
+.switch-link:hover {
+    text-decoration: underline;
+}
+
+.captcha-section {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
